@@ -1,0 +1,7 @@
+metric,usd
+Historical VaR 99% 1d,170768.0
+Historical ES 99% 1d,228142.0
+Parametric VaR 99% 1d,144873.0
+Parametric ES 99% 1d,167053.0
+Historical VaR 99% 10d (sqrt-time),540015.0
+Portfolio daily sigma,65454.0

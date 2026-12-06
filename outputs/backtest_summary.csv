@@ -1,0 +1,3 @@
+method,observations,expected_exceptions,actual_exceptions,kupiec_LR,p_value,result_5pct,last250_exceptions,basel_zone
+Historical,750,7.5,13,3.34,0.068,Accept,5,YELLOW
+Parametric,750,7.5,16,7.34,0.007,Reject,6,YELLOW

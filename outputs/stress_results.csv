@@ -1,0 +1,6 @@
+scenario,equity_pnl,rates_pnl,fx_pnl,total_pnl,rates_pnl_linear_only,convexity_effect,multiple_of_var
+Rates +200bp,0.0,-850000.0,0.0,-850000.0,-900000,50000.0,5.0
+Equity -20%,-1000000.0,0.0,0.0,-1000000.0,0,0.0,5.9
+EUR -10% vs USD,0.0,0.0,-300000.0,-300000.0,0,0.0,1.8
+"Inflation shock (eq -15%, +150bp, EUR -5%)",-750000.0,-646875.0,-150000.0,-1546875.0,-675000,28125.0,9.1
+"Flight to quality (eq -25%, -100bp, EUR -8%)",-1250000.0,462500.0,-240000.0,-1027500.0,450000,12500.0,6.0
